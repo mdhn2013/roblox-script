@@ -1,5 +1,5 @@
-loadstring(game:HttpGet("https://xain01.gg/XaiG"))()
-if not XaiG then error("Failed to load XaiG") end
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mdhn2013/roblox-script/refs/heads/main/XaiG.lua"))()
+if not XaiG then error("Critical file error") end
 
 local Players =3D game:GetService("Players")
 local RunService =3D game:GetService("RunService")
