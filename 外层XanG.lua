@@ -14,7 +14,7 @@ local PG = LP:WaitForChild("PlayerGui")
 local CoreGui = game:GetService("CoreGui")
 
 local Window = XaiG.Window({
-    name = "👑Xain01.gg",
+    name = "滚木",
     subtitle = "Criminal Simulator",
     configName = "game05_game",
     folded = true,
