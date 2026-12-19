@@ -1222,7 +1222,7 @@ function XaiGDevice:SetAppStatus(name, status)
 end
 function XaiGDevice:_updateAppCanvas()
     if self.Destroyed or not self.AppLayout or not self.AppBody then return end
-    local contentHeight = self.AppLayout.AbsoluteContentSize.Y + 28
+    local contentHeight = self.AppLayout.AbsoluteContentSize.Y + 40
     local windowHeight = self.AppBody.AbsoluteWindowSize.Y
     self.AppBody.CanvasSize = UDim2.fromOffset(0, math.max(contentHeight, windowHeight))
 end
